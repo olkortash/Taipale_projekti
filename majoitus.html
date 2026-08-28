@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Majoitus</title>
+</head>
+
+<body>
+    <header>
+        <h1>Majoitus</h1>
+        <nav>
+            <ul>
+                <li class="back"><a href="index.html">Takaisin</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="description">
+        
+        <p>Meillä voit vuokrata mökin, teltan, asuntoauto- tai vaunupaikan tai huoneen päärakennukselta.</p>
+
+        <h2>Mökit</h2>
+        
+        <p>Mökkejä on kahta kokoa. Pieniä neljän hengen mökkejä löytyy kuusi kappaletta. Niihin voi pedata myös yhden
+            lisävuoteen
+            sohvalle. Suurempia kahdeksan hengen mökkejä on kymmenen kappaletta.</p>
+        
+            <p>Pienen mökin vuorokausihinta on 70 €.</p>
+            
+            <a id="toggleForm" class="lomake">Vuokraa pieni mökki tästä.</a>
+            <div id="myForm" class="hidden">
+                <h2>Varaa pieni mökki. 70€ per yö.</h2>
+
+                <form id="theForm">
+
+
+                    <label for="name">
+                        Nimi:
+                    </label>
+                    <input type="text" id="name"><br><br>
+
+                    <label for="eMail">
+                        Sähköpostiosoitteesi:
+                    </label>
+                    <input type="email" id="eMail"><br><br>
+
+                    <label for="phoneNumber">
+                        Puhelinnumero:
+                    </label>
+                    <input type="tel" id="phoneNumber"><br><br>
+
+                    <label for="arrival">
+                        Saapumis pvm:
+                    </label>
+                    <input type="date" id="arrival" min="minAp">
+
+                    <label for="departure">
+                        Lähtö pvm:
+                    </label>
+                    <input type="date" id="departure"><br>
+                    <button id="calculate">Laske hinta</button><br>
+
+                    <button type="submit" class="submitButton">Lähetä</button>
+                    <button type="reset" class="resetButton">Tyhjennä</button>
+                    <p id="feedback" class="feedback"></p>
+                    <p id="cost" class="cost"></p>
+                </form>
+            </div>
+
+            <p>Ison mökin vuorokausihinta on 100 €. </p>
+            
+            
+            <a id="toggleForm2" class="lomake">Vuokraa suuri mökki tästä.</a><br>
+
+            <div id="myForm2" class="hidden">
+                <h2>Varaa iso mökki. 100€ per yö.</h2>
+
+                <form id="theForm2">
+
+                    <label for="name">
+                        Nimi:
+                    </label>
+                    <input type="text" id="name2"><br><br>
+
+                    <label for="eMail">
+                        Sähköpostiosoitteesi:
+                    </label>
+                    <input type="email" id="eMail2">
+
+                    <label for="phoneNumber">
+                        Puhelinnumero:
+                    </label>
+                    <input type="tel" id="phoneNumber2"><br><br>
+
+                    <label for="arrival">
+                        Saapumis pvm:
+                    </label>
+                    <input type="date" id="arrival2">
+
+                    <label for="departure">
+                        Lähtö pvm:
+                    </label>
+                    <input type="date" id="departure2"><br>
+
+                    <button type="submit" class="submitButton">Lähetä</button>
+                    <button type="reset" class="resetButton">Tyhjennä</button>
+                    <p id="feedback2" class="feedback"></p>
+                </form>
+            </div>
+
+        
+        <h2>Teltat</h2>
+        
+        <p>Meillä on oma telttailualue, jolta voi vuokrata telttamajoituksen nukkumisvarusteineen. Telttojen koot
+            vaihtelevat
+            kolmen hengen teltasta kuuden hengen telttaan. Yhden teltan vuorokausihinta on 5 € plus 10 € jokaiselta
+            yöpyjältä.
+            Telttamajoitusta on tarjolla kesäkuun alusta syyskuun loppuun.</p>
+        
+            <a id="toggleForm3" class="lomake">Varaa telttamajoitus tästä.</a><br>
+
+            <div id="myForm3" class="hidden">
+                <h2>Varaa teltta.</h2>
+
+                <form id="theForm3">
+
+                    <label for="name">
+                        Nimi:
+                    </label>
+                    <input type="text" id="name3"><br><br>
+
+                    <label for="eMail">
+                        Sähköpostiosoitteesi:
+                    </label>
+                    <input type="email" id="eMail3">
+
+                    <label for="phoneNumber">
+                        Puhelinnumero:
+                    </label>
+                    <input type="tel" id="phoneNumber3"><br><br>
+
+                    <label for="arrival">
+                        Saapumis pvm:
+                    </label>
+                    <input type="date" id="arrival3">
+
+                    <label for="departure">
+                        Lähtö pvm:
+                    </label>
+                    <input type="date" id="departure3"><br>
+
+                    <label for="people">
+                        Yöpyjien määrä:
+                    </label>
+                    <select name="peopleCount" id="peopleCount">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                        <option value="11">11</option>
+                        <option value="12">12</option>
+                        <option value="13">13</option>
+                        <option value="14">14</option>
+                        <option value="15">15</option>
+                        <option value="16">16</option>
+                        <option value="17">17</option>
+                        <option value="18">18</option>
+                        <option value="19">19</option>
+                        <option value="20">20</option>
+                    </select><br><br>
+
+                    <p id="cost3" class="cost3">Hinta: 10€</p>
+
+                    <button type="submit" class="submitButton">Lähetä</button>
+                    <button type="reset" class="resetButton">Tyhjennä</button>
+                    <p id="feedback3" class="feedback"></p>
+                </form>
+            </div>
+        
+
+            <h2>Asuntoautopaikat</h2>
+
+        
+
+            <p>Asuntoautoille- ja vaunuille on joukko omia paikkoja, joilla on jaettu huoltorakennus. Paikkoja löytyy
+            kahdellekymmenelle kulkuneuvolle. Paikan vuorokausivuokra on 20 € läpi vuoden.</p>
+        
+            <a id="toggleForm4" class="lomake">Varaa asuntoautopaikka tästä.</a><br>
+
+            <div id="myForm4" class="hidden">
+                <h2></h2>
+
+                <form id="theForm4">
+
+                    <label for="name">
+                        Nimi:
+                    </label>
+                    <input type="text" id="name4"><br><br>
+
+                    <label for="eMail">
+                        Sähköpostiosoitteesi:
+                    </label>
+                    <input type="email" id="eMail4">
+
+                    <label for="phoneNumber">
+                        Puhelinnumero:
+                    </label>
+                    <input type="tel" id="phoneNumber4"><br><br>
+
+                    <label for="arrival">
+                        Saapumis pvm:
+                    </label>
+                    <input type="date" id="arrival4">
+
+                    <label for="departure">
+                        Lähtö pvm:
+                    </label>
+                    <input type="date" id="departure4"><br>
+                    <button type="submit" class="submitButton">Lähetä</button>
+                    <button type="reset" class="resetButton">Tyhjennä</button>
+                    <p id="feedback4" class="feedback"></p>
+                </form>
+            </div>
+        
+
+            <h2>Hotellimajoitus</h2>
+        
+            <p>Päärakennuksessamme on hotellihuoneita 30 kappaletta. Näistä 20 on kahden hengen huoneita ja 10 neljän hengen
+            huoneita.
+            Jokaisessa huoneessa on oma kylpyhuone ja pieni keittiö. Huoneisiin on mahdollista levittää sohvasta yksi
+            lisävuode.
+            Aamiainen kuuluu huoneiden hintaan. Kahden hengen huoneen vuorokausihinta on 90 € ja neljän hengen huoneen
+            vuorokausihinta on 130 €.</p>
+        
+            <a id="toggleForm5" class="lomake">Varaa huone tästä.</a><br><br>
+
+    
+        
+        </div><br><br>
+    
+        <footer>@copyrights reserved for: Taipaleen-Leirikeskukset Oy</footer>
+
+        <script src="JavaScriptMajoitus.js"></script>
+</body>
+
+</html>
+(Avautuu lomake.)
+(Avautuu lomake.)
+(Avautuu lomake.)
+
+
+
+(Avautuu lomake.)
